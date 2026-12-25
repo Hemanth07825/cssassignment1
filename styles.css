@@ -1,0 +1,36 @@
+body{
+    background-color: coral;
+}
+.head{
+    color: darkblue;
+}
+#bglime{
+    background-color: lightgreen;
+}
+#bglime .highlightred {
+    color: red;
+}
+p{
+    color: white;
+}
+#para {
+    color: green;
+}
+p .highlightblack{
+    color: black;
+    font-size: 25px;
+}
+li .highlighthere1{
+    color: green;
+    background-color: yellow;
+}
+li .highlighthere2{
+    color: darkblue;
+    background-color: rgba(0, 0, 139, 0.519);
+}
+li#bluecolor{
+    color: blue;
+}
+li.redcolor{
+    color: red;
+}
